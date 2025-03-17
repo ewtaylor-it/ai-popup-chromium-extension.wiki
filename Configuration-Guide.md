@@ -24,7 +24,7 @@ const targetHostUrl = null;
 ```
 The extension will then always rely on the local `target-hosts.json`.
 
-# Pop-Up Customization
+# Pop-Up Customisation
 
 - **`content.js`** handles the look and feel of the pop-up.  
   - Change text content, styling, and behavior directly in the file.  
@@ -53,4 +53,4 @@ The extension will then always rely on the local `target-hosts.json`.
     "By clicking 'Continue' you confirm your understanding of the above.";
     ```
 
-    You can modify it to suit your organization’s guidelines.
+    You can modify it to suit your organisation’s guidelines.
