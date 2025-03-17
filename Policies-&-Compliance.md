@@ -1,8 +1,8 @@
-# Organizational Policies
+# Organisational Policies
 
-Many organizations have regulations around user data and AI usage. This extension provides a pop-up warning, reminding users to handle sensitive information responsibly. Please ensure:
+Many organisations have regulations around user data and AI usage. This extension provides a pop-up warning, reminding users to handle sensitive information responsibly. Please ensure:
 
-- Your warnings or disclaimers align with legal and organizational guidelines.  
+- Your warnings or disclaimers align with legal and organisational guidelines.  
 - You have informed consent or knowledge from users if you track their activity.
 
 # Privacy Considerations
