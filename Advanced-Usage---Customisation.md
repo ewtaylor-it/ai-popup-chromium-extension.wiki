@@ -16,8 +16,8 @@
   ```js
   chrome.runtime.sendMessage({ type: "GET_DOMAIN" }, (response) => {
     const domain = response.domain;
-    if (domain.includes("chat.openai.com")) {
-      header.innerText = "Warning for OpenAI Chat";
+    if (domain.includes("chatgpt.com")) {
+      header.innerText = "Warning for ChatGPT";
     } else if (domain.includes("claude.ai")) {
       header.innerText = "Warning for Claude";
     }
