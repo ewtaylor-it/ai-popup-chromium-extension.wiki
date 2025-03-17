@@ -10,7 +10,7 @@
    - Navigate to a known AI domain in the `target-hosts.json` (e.g., `chatgpt.com`).  
    - A pop-up overlay should appear with your custom warning.
 
-# Enterprise / Organization Setup
+# Enterprise / Organisation Setup
 
 1. **Pack the Extension**  
    - Go to `chrome://extensions` or `edge://extensions` > **Pack extension**.  
