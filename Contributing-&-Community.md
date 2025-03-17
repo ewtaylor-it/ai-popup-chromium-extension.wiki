@@ -17,4 +17,4 @@
 
 # Code of Conduct
 
-Please follow a respectful and constructive approach to contributions. If issues arise, maintainers will step in to moderate the discussion.
+Please follow a respectful and constructive approach to contributions. If issues arise, a maintainer will step in to moderate the discussion.
