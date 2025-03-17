@@ -12,7 +12,7 @@
 
 # Cloning the Repository
 
-1. Click **Fork** on the main GitHub page if you want your own copy under a personal or organizational account.  
+1. Click **Fork** on the main GitHub page if you want your own copy under a personal or organisational account.  
 2. Open your terminal and run:  
    ```bash
    git clone https://github.com/ewtaylor-it/ai-popup-chromium-extension.git
